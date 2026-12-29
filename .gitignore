@@ -1,0 +1,34 @@
+# Dependências
+node_modules/
+
+# Next.js e build
+/.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Testes
+/coverage/
+
+# Variáveis de ambiente (somente o exemplo é versionado)
+.env*
+!.env.example
+
+# Supabase CLI
+/supabase/.branches/
+/supabase/.temp/
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
+
+# Certificados e chaves
+*.pem
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.idea/
